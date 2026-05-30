@@ -1,0 +1,39 @@
+{
+  "name": "@tim-w-james/biome-config",
+  "version": "0.1.1",
+  "description": "Opinionated Biome JS config",
+  "keywords": [
+    "biome",
+    "biomejs",
+    "biomeconfig",
+    "react",
+    "typescript"
+  ],
+  "homepage": "https://github.com/Tim-W-James/biome-config#readme",
+  "bugs": {
+    "url": "https://github.com/Tim-W-James/biome-config/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Tim-W-James/biome-config.git"
+  },
+  "license": "MIT",
+  "author": "Tim-W-James <38764646+Tim-W-James@users.noreply.github.com>",
+  "type": "module",
+  "dependencies": {},
+  "devDependencies": {
+    "@biomejs/biome": "2.4.16"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": "2.4.16"
+  },
+  "scripts": {
+    "test": "biome",
+    "format": "biome --format",
+    "build": "echo \"No build step required\"",
+    "start": "echo \"No start step required\""
+  },
+  "exports": {
+    "./biome": "./biome.json"
+  }
+}

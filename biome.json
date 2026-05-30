@@ -1,0 +1,308 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.4.16/schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": { "includes": ["**", "!!**/dist", "!!*.config.cjs"] },
+  "formatter": {
+    "enabled": true,
+    "formatWithErrors": false,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineEnding": "lf",
+    "lineWidth": 80,
+    "attributePosition": "auto",
+    "trailingNewline": true,
+    "bracketSameLine": false,
+    "bracketSpacing": true,
+    "expand": "auto",
+    "useEditorconfig": true
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "a11y": {
+        "noNoninteractiveElementInteractions": "on"
+      },
+      "complexity": {
+        "noExcessiveCognitiveComplexity": "on",
+        "noExcessiveNestedTestSuites": "on",
+        "noImplicitCoercions": "on",
+        "noUselessCatchBinding": "on",
+        "noUselessStringConcat": "on",
+        "noUselessUndefined": "on",
+        "noVoid": "on",
+        "useMaxParams": { "level": "on", "options": { "max": 6 } },
+        "useSimplifiedLogicExpression": "on",
+        "useWhile": "on"
+      },
+      "correctness": {
+        "noGlobalDirnameFilename": "on",
+        "noNestedComponentDefinitions": "on",
+        "noNextAsyncClientComponent": "on",
+        "noNodejsModules": "on",
+        "noProcessGlobal": "on",
+        "noReactPropAssignments": "on",
+        "noUndeclaredDependencies": "on",
+        "noUndeclaredVariables": "on",
+        "noUnresolvedImports": "on",
+        "useJsonImportAttributes": "on",
+        "useSingleJsDocAsterisk": "on",
+        "useUniqueElementIds": "on"
+      },
+      "nursery": {
+        "noAmbiguousAnchorText": "on",
+        "noBaseToString": "on",
+        "noBeforeInteractiveScriptOutsideDocument": "on",
+        "noComponentHookFactories": "on",
+        "noConditionalExpect": "on",
+        "noContinue": "on",
+        "noDivRegex": "on",
+        "noDuplicateEnumValues": "on",
+        "noDuplicatedSpreadProps": "on",
+        "noEqualsToNull": "on",
+        "noFloatingClasses": "on",
+        "noFloatingPromises": "on",
+        "noIdenticalTestTitle": "on",
+        "noImpliedEval": "on",
+        "noIncrementDecrement": "on",
+        "noInlineStyles": "on",
+        "noJsxLeakedDollar": "on",
+        "noJsxNamespace": "on",
+        "noJsxPropsBind": "on",
+        "noLeakedRender": "on",
+        "noLoopFunc": "on",
+        "noMisleadingReturnType": "on",
+        "noMisusedPromises": "on",
+        "noMultiAssign": "on",
+        "noMultiStr": "on",
+        "noNestedPromises": "on",
+        "noParametersOnlyUsedInRecursion": "on",
+        "noPlaywrightUselessAwait": "on",
+        "noPlaywrightWaitForTimeout": "on",
+        "noProto": "on",
+        "noReactStringRefs": "on",
+        "noRedundantDefaultExport": "on",
+        "noReturnAssign": "on",
+        "noScriptUrl": "on",
+        "noUnknownAttribute": "on",
+        "noUnnecessaryConditions": "on",
+        "noUnnecessaryTemplateExpression": "on",
+        "noUnsafePlusOperands": "on",
+        "noUselessReturn": "on",
+        "noUselessTypeConversion": "on",
+        "useArraySome": "on",
+        "useAwaitThenable": "on",
+        "useConsistentEnumValueType": "on",
+        "useConsistentMethodSignatures": "on",
+        "useConsistentTestIt": "on",
+        "useDestructuring": "on",
+        "useDisposables": "on",
+        "useDomNodeTextContent": "on",
+        "useDomQuerySelector": "on",
+        "useErrorCause": "on",
+        "useExhaustiveSwitchCases": "on",
+        "useExpect": "on",
+        "useFind": "on",
+        "useIframeSandbox": "on",
+        "useImportsFirst": "on",
+        "useNullishCoalescing": "on",
+        "usePlaywrightValidDescribeCallback": "on",
+        "useReduceTypeParameter": "on",
+        "useRegexpExec": "on",
+        "useSortedClasses": "on",
+        "useSpread": "on",
+        "useStringStartsEndsWith": "on",
+        "useTestHooksInOrder": "on",
+        "useTestHooksOnTop": "on",
+        "useUnicodeRegex": "on",
+        "noEmptyObjectKeys": "on",
+        "noTopLevelLiterals": "on",
+        "noUntrustedLicenses": "on",
+        "useRequiredScripts": {
+          "level": "error",
+          "options": { "requiredScripts": ["test", "build", "start"] }
+        },
+        "noDeprecatedMediaType": "on",
+        "noDuplicateSelectors": "on",
+        "noHexColors": "on",
+        "useBaseline": "on"
+      },
+      "performance": {
+        "noAwaitInLoops": "on",
+        "noBarrelFile": "on",
+        "noDelete": "on",
+        "noNamespaceImport": "on",
+        "noReExportAll": "on",
+        "useTopLevelRegex": "on"
+      },
+      "security": {
+        "noSecrets": "on"
+      },
+      "style": {
+        "noCommonJs": "on",
+        "noDoneCallback": "on",
+        "noEnum": "on",
+        "noExportedImports": "on",
+        "noInferrableTypes": "on",
+        "noMagicNumbers": "on",
+        "noNamespace": "on",
+        "noNegationElse": "on",
+        "noParameterAssign": "on",
+        "noProcessEnv": "on",
+        "noRestrictedGlobals": "on",
+        "noRestrictedImports": "on",
+        "noShoutyConstants": "on",
+        "noSubstr": "on",
+        "noUnusedTemplateLiteral": "on",
+        "noUselessElse": "on",
+        "noYodaExpression": "on",
+        "useArrayLiterals": "on",
+        "useAsConstAssertion": "on",
+        "useAtIndex": "on",
+        "useBlockStatements": "on",
+        "useCollapsedElseIf": "on",
+        "useCollapsedIf": "on",
+        "useComponentExportOnlyModules": "on",
+        "useConsistentArrayType": "on",
+        "useConsistentArrowReturn": "on",
+        "useConsistentBuiltinInstantiation": "on",
+        "useConsistentCurlyBraces": "on",
+        "useConsistentMemberAccessibility": "on",
+        "useConsistentObjectDefinitions": "on",
+        "useConsistentTypeDefinitions": {
+          "level": "on",
+          "options": { "style": "type" }
+        },
+        "useDefaultParameterLast": "on",
+        "useDefaultSwitchClause": "on",
+        "useExplicitLengthCheck": "on",
+        "useExportsLast": "on",
+        "useFilenamingConvention": {
+          "level": "on",
+          "options": { "filenameCases": ["camelCase"] }
+        },
+        "useForOf": "on",
+        "useFragmentSyntax": "on",
+        "useNamingConvention": "on",
+        "useNumberNamespace": "on",
+        "useNumericSeparators": "on",
+        "useObjectSpread": "on",
+        "useReactFunctionComponents": "on",
+        "useReadonlyClassProperties": "on",
+        "useSelfClosingElements": "on",
+        "useShorthandAssign": "on",
+        "useSingleVarDeclarator": "on",
+        "useSymbolDescription": "on",
+        "useThrowNewError": "on",
+        "useThrowOnlyError": "on",
+        "useTrimStartEnd": "on",
+        "useUnifiedTypeSignatures": "on",
+        "noValueAtRule": "on"
+      },
+      "suspicious": {
+        "noAlert": "on",
+        "noBitwiseOperators": "on",
+        "noConsole": {
+          "level": "on",
+          "options": {
+            "allow": [
+              "warn",
+              "error",
+              "info",
+              "dir",
+              "table",
+              "assert",
+              "count",
+              "time",
+              "timeLog",
+              "trace",
+              "groupCollapsed",
+              "groupEnd"
+            ]
+          }
+        },
+        "noConstantBinaryExpressions": "on",
+        "noEmptyBlockStatements": "on",
+        "noEmptySource": "on",
+        "noEvolvingTypes": "on",
+        "noMisplacedAssertion": "on",
+        "noReactForwardRef": "on",
+        "noSkippedTests": "on",
+        "noUnassignedVariables": "on",
+        "noUnusedExpressions": "on",
+        "noWith": "on",
+        "useAdjacentOverloadSignatures": "on",
+        "useAwait": "on",
+        "useErrorMessage": "on",
+        "useGuardForIn": "on",
+        "useNumberToFixedDigitsArgument": "on",
+        "useStrictMode": "on",
+        "noDuplicateDependencies": "on"
+      }
+    },
+    "includes": [
+      "**",
+      "*.*",
+      "**",
+      "!**/dist",
+      "!**/types",
+      "!**/storybook-static",
+      "!**/*module.scss.d.ts",
+      "!**/cssClasses.d.ts",
+      "!**/vite-env.d.ts"
+    ]
+  },
+  "javascript": {
+    "formatter": {
+      "jsxQuoteStyle": "double",
+      "quoteProperties": "asNeeded",
+      "trailingCommas": "all",
+      "semicolons": "always",
+      "arrowParentheses": "always",
+      "bracketSameLine": false,
+      "quoteStyle": "double",
+      "attributePosition": "auto",
+      "bracketSpacing": true
+    }
+  },
+  "html": {
+    "formatter": {
+      "selfCloseVoidElements": "always"
+    }
+  },
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "source": {
+        "organizeImports": "on",
+        "noDuplicateClasses": "on",
+        "useSortedAttributes": "on",
+        "useSortedInterfaceMembers": "on",
+        "useSortedProperties": "on"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["*.test.{ts,tsx}"],
+      "linter": {
+        "rules": {
+          "style": { "noMagicNumbers": "off", "noNonNullAssertion": "off" }
+        }
+      }
+    },
+    {
+      "includes": ["*.stories.@{ts,tsx}", "*.story.@{ts,tsx}"],
+      "linter": {
+        "rules": {
+          "correctness": {
+            "useHookAtTopLevel": "off"
+          },
+          "style": {
+            "noDefaultExport": "off"
+          }
+        }
+      }
+    }
+  ]
+}
